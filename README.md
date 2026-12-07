@@ -24,6 +24,16 @@
 
 > **Note:** DPI-bypass backend integration (`winws.exe` / WinDivert) is not yet implemented in the active runtime. DPIra1n currently provides VPN management and Windows proxy functionality.
 
+## 📸 Preview
+
+<p align="center">
+  <img src="assets/main_menu.jpeg" width="850" alt="DPIra1n main menu">
+</p>
+
+<p align="center">
+  <i>DPIra1n interactive CLI</i>
+</p>
+
 ## 🛠 Tech stack
 
 | Component | Technology |
