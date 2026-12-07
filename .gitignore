@@ -1,0 +1,30 @@
+# User-specific configuration
+/config.toml
+/.env
+/.env.*
+
+# Runtime data and logs
+/runtime/
+/*.log
+*.log
+
+# Local engines, binaries and geodata
+/engine/
+/dpira1n.exe
+
+# Build artifacts and backups
+/target/
+/backups/
+*.backup-*
+*.bak
+*.tmp
+*.old
+
+# OS / editor files
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary ANSI backups
+*.ansi-backup

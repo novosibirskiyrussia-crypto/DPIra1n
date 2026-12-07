@@ -1,0 +1,10 @@
+[package]
+name = "dpira1n-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+[[bin]]
+name = "dpira1n"
+path = "src/main.rs"
+[dependencies]
+dpira1n-core = { path = "../dpira1n-core" }

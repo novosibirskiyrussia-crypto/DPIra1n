@@ -1,0 +1,15 @@
+id = "general"
+name = "General"
+description = "General service collection; backend strategy is not configured yet."
+[[services]]
+name = "Discord"
+domains = ["discord.com", "discord.gg", "discord.media"]
+[[services]]
+name = "YouTube"
+domains = ["youtube.com", "youtu.be", "googlevideo.com"]
+[[services]]
+name = "Telegram"
+domains = ["telegram.org", "t.me", "telegram.me"]
+[[services]]
+name = "AI services"
+domains = ["chatgpt.com", "openai.com", "gemini.google.com", "claude.ai"]

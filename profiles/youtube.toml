@@ -1,0 +1,6 @@
+id = "youtube"
+name = "YouTube"
+description = "YouTube service profile; backend strategy is not configured yet."
+[[services]]
+name = "YouTube"
+domains = ["youtube.com", "youtu.be", "googlevideo.com", "youtubei.googleapis.com"]

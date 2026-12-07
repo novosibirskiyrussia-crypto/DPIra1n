@@ -1,0 +1,6 @@
+id = "telegram"
+name = "Telegram"
+description = "Telegram service profile; backend strategy is not configured yet."
+[[services]]
+name = "Telegram"
+domains = ["telegram.org", "t.me", "telegram.me", "telegram.dog"]

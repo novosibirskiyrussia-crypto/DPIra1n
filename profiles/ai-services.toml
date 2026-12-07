@@ -1,0 +1,12 @@
+id = "ai-services"
+name = "AI services"
+description = "AI service collection; backend strategy is not configured yet."
+[[services]]
+name = "ChatGPT"
+domains = ["chatgpt.com", "openai.com", "oaistatic.com", "oaiusercontent.com"]
+[[services]]
+name = "Gemini"
+domains = ["gemini.google.com", "ai.google.dev", "googleapis.com"]
+[[services]]
+name = "Claude"
+domains = ["claude.ai", "anthropic.com"]

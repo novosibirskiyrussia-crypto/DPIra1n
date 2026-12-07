@@ -1,0 +1,6 @@
+id = "discord"
+name = "Discord"
+description = "Discord service profile; backend strategy is not configured yet."
+[[services]]
+name = "Discord"
+domains = ["discord.com", "discord.gg", "discord.media"]

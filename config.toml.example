@@ -1,0 +1,15 @@
+active_profile = "general"
+vpn_profiles = []
+[engine]
+path = "engine/winws.exe"
+windivert_dll = "engine/WinDivert.dll"
+windivert_driver = "engine/WinDivert64.sys"
+[interface]
+default = "shell"
+developer_mode = false
+[diagnostics]
+enabled = true
+
+[vpn_engines]
+xray_path = ""
+sing_box_path = ""
