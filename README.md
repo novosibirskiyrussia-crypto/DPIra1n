@@ -27,7 +27,7 @@
 ## 📸 Preview
 
 <p align="center">
-  <img src="assets/main_menu.jpeg" width="850" alt="DPIra1n main menu">
+  <img src="assets/main_menu.jpg" width="850" alt="DPIra1n main menu">
 </p>
 
 <p align="center">
